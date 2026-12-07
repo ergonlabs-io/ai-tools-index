@@ -86,6 +86,13 @@ groups:
         url: https://github.com/microsoft/mcp
         repo: microsoft/mcp
         description: Catalog of Microsoft's official MCP servers, including Azure.
+      - name: FairValid MCP
+        dex: 108
+        url: https://fairvalid.com/help/mcp
+        hosted: true
+        license: Proprietary hosted service; MIT integration manifests and skills
+        description: Authenticated hosted email verification and B2B contact discovery for agents.
+        added: 2026-12-07
   - title: Reference and tooling
     tools:
       - name: Reference servers
