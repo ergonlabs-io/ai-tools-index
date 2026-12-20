@@ -4,28 +4,28 @@
     "full_name": "Aider-AI/aider",
     "license": "Apache-2.0",
     "pushed_at": "2026-05-22T14:02:20Z",
-    "stars": 50529
+    "stars": 50542
   },
   "Arize-ai/phoenix": {
     "archived": false,
     "full_name": "Arize-ai/phoenix",
     "license": null,
-    "pushed_at": "2026-12-19T11:10:02Z",
-    "stars": 12731
+    "pushed_at": "2026-12-20T11:10:44Z",
+    "stars": 12739
   },
   "BerriAI/litellm": {
     "archived": false,
     "full_name": "BerriAI/litellm",
     "license": null,
-    "pushed_at": "2026-12-19T11:45:01Z",
-    "stars": 65314
+    "pushed_at": "2026-12-20T11:53:05Z",
+    "stars": 65369
   },
   "ChromeDevTools/chrome-devtools-mcp": {
     "archived": false,
     "full_name": "ChromeDevTools/chrome-devtools-mcp",
     "license": "BSD-3-Clause",
     "pushed_at": "2026-12-18T13:00:55Z",
-    "stars": 63950
+    "stars": 63983
   },
   "Helicone/helicone": {
     "archived": false,
@@ -45,50 +45,50 @@
     "archived": false,
     "full_name": "Kilo-Org/kilocode",
     "license": "MIT",
-    "pushed_at": "2026-12-19T09:06:00Z",
-    "stars": 28340
+    "pushed_at": "2026-12-20T12:03:32Z",
+    "stars": 28353
   },
   "OpenHands/OpenHands": {
     "archived": false,
     "full_name": "OpenHands/OpenHands",
     "license": "MIT",
-    "pushed_at": "2026-12-19T09:50:55Z",
-    "stars": 95863
+    "pushed_at": "2026-12-20T12:03:41Z",
+    "stars": 95923
   },
   "Portkey-AI/gateway": {
     "archived": false,
     "full_name": "Portkey-AI/gateway",
     "license": "MIT",
     "pushed_at": "2026-11-20T03:19:48Z",
-    "stars": 13527
+    "stars": 13534
   },
   "PrefectHQ/fastmcp": {
     "archived": false,
     "full_name": "PrefectHQ/fastmcp",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T11:42:39Z",
-    "stars": 29058
+    "pushed_at": "2026-12-20T11:42:41Z",
+    "stars": 29066
   },
   "QwenLM/qwen-code": {
     "archived": false,
     "full_name": "QwenLM/qwen-code",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T11:54:52Z",
-    "stars": 31473
+    "pushed_at": "2026-12-20T12:02:35Z",
+    "stars": 31492
   },
   "RooCodeInc/Roo-Code": {
     "archived": true,
     "full_name": "RooCodeInc/Roo-Code",
     "license": "Apache-2.0",
     "pushed_at": "2026-05-15T18:08:47Z",
-    "stars": 24217
+    "stars": 24218
   },
   "SWE-agent/SWE-agent": {
     "archived": false,
     "full_name": "SWE-agent/SWE-agent",
     "license": "MIT",
     "pushed_at": "2026-12-14T22:56:36Z",
-    "stars": 21004
+    "stars": 21005
   },
   "TabbyML/tabby": {
     "archived": true,
@@ -101,98 +101,98 @@
     "archived": false,
     "full_name": "aaif-goose/goose",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-18T17:32:08Z",
-    "stars": 57877
+    "pushed_at": "2026-12-19T12:20:03Z",
+    "stars": 57923
   },
   "anomalyco/opencode": {
     "archived": false,
     "full_name": "anomalyco/opencode",
     "license": "MIT",
-    "pushed_at": "2026-12-19T11:53:20Z",
-    "stars": 234369
+    "pushed_at": "2026-12-20T12:01:58Z",
+    "stars": 234655
   },
   "anthropics/claude-agent-sdk-python": {
     "archived": false,
     "full_name": "anthropics/claude-agent-sdk-python",
     "license": "MIT",
     "pushed_at": "2026-12-18T21:18:43Z",
-    "stars": 8823
+    "stars": 8827
   },
   "anthropics/claude-code": {
     "archived": false,
     "full_name": "anthropics/claude-code",
     "license": null,
-    "pushed_at": "2026-12-19T02:55:16Z",
-    "stars": 159695
+    "pushed_at": "2026-12-19T22:05:14Z",
+    "stars": 159829
   },
   "awslabs/mcp": {
     "archived": false,
     "full_name": "awslabs/mcp",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-18T21:02:18Z",
-    "stars": 10040
+    "stars": 10042
   },
   "browser-use/browser-use": {
     "archived": false,
     "full_name": "browser-use/browser-use",
     "license": "MIT",
     "pushed_at": "2026-12-16T19:51:26Z",
-    "stars": 123883
+    "stars": 123945
   },
   "browserbase/stagehand": {
     "archived": false,
     "full_name": "browserbase/stagehand",
     "license": "MIT",
-    "pushed_at": "2026-12-19T00:18:21Z",
-    "stars": 26371
+    "pushed_at": "2026-12-20T08:06:19Z",
+    "stars": 26376
   },
   "charmbracelet/crush": {
     "archived": false,
     "full_name": "charmbracelet/crush",
     "license": null,
-    "pushed_at": "2026-12-19T03:58:48Z",
-    "stars": 29766
+    "pushed_at": "2026-12-20T04:06:46Z",
+    "stars": 29788
   },
   "cline/cline": {
     "archived": false,
     "full_name": "cline/cline",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-18T12:41:03Z",
-    "stars": 72239
+    "stars": 72257
   },
   "cloudflare/mcp-server-cloudflare": {
     "archived": false,
     "full_name": "cloudflare/mcp-server-cloudflare",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-18T20:13:42Z",
-    "stars": 4548
+    "stars": 4549
   },
   "comet-ml/opik": {
     "archived": false,
     "full_name": "comet-ml/opik",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-18T21:42:36Z",
-    "stars": 23662
+    "pushed_at": "2026-12-19T16:09:28Z",
+    "stars": 23679
   },
   "continuedev/continue": {
     "archived": false,
     "full_name": "continuedev/continue",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-09T10:05:43Z",
-    "stars": 36697
+    "pushed_at": "2026-12-20T11:00:14Z",
+    "stars": 36701
   },
   "crewAIInc/crewAI": {
     "archived": false,
     "full_name": "crewAIInc/crewAI",
     "license": "MIT",
-    "pushed_at": "2026-12-19T03:13:40Z",
-    "stars": 62038
+    "pushed_at": "2026-12-20T09:24:25Z",
+    "stars": 62074
   },
   "docker/docker-agent": {
     "archived": false,
     "full_name": "docker/docker-agent",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T05:00:56Z",
+    "pushed_at": "2026-12-20T02:36:51Z",
     "stars": 4755
   },
   "dyad-sh/dyad": {
@@ -200,14 +200,14 @@
     "full_name": "dyad-sh/dyad",
     "license": null,
     "pushed_at": "2026-12-19T10:36:46Z",
-    "stars": 22619
+    "stars": 22629
   },
   "e2b-dev/E2B": {
     "archived": false,
     "full_name": "e2b-dev/E2B",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-18T15:09:23Z",
-    "stars": 15293
+    "pushed_at": "2026-12-20T07:43:09Z",
+    "stars": 15303
   },
   "ergonlabs-io/omni": {
     "archived": false,
@@ -221,21 +221,21 @@
     "full_name": "exa-labs/exa-mcp-server",
     "license": "MIT",
     "pushed_at": "2026-12-19T03:34:34Z",
-    "stars": 5352
+    "stars": 5357
   },
   "firecrawl/firecrawl": {
     "archived": false,
     "full_name": "firecrawl/firecrawl",
     "license": "AGPL-3.0",
-    "pushed_at": "2026-12-18T23:07:23Z",
-    "stars": 221847
+    "pushed_at": "2026-12-20T03:53:48Z",
+    "stars": 222145
   },
   "firecrawl/firecrawl-mcp-server": {
     "archived": false,
     "full_name": "firecrawl/firecrawl-mcp-server",
     "license": "MIT",
-    "pushed_at": "2026-12-19T06:21:28Z",
-    "stars": 8098
+    "pushed_at": "2026-12-19T16:33:20Z",
+    "stars": 8108
   },
   "get-convex/chef": {
     "archived": false,
@@ -248,78 +248,78 @@
     "archived": false,
     "full_name": "ggml-org/llama.cpp",
     "license": "MIT",
-    "pushed_at": "2026-12-19T11:46:02Z",
-    "stars": 139826
+    "pushed_at": "2026-12-20T12:03:15Z",
+    "stars": 139938
   },
   "github/copilot-cli": {
     "archived": false,
     "full_name": "github/copilot-cli",
     "license": null,
     "pushed_at": "2026-12-18T16:21:25Z",
-    "stars": 11595
+    "stars": 11598
   },
   "github/github-mcp-server": {
     "archived": false,
     "full_name": "github/github-mcp-server",
     "license": "MIT",
-    "pushed_at": "2026-12-19T11:43:55Z",
-    "stars": 35392
+    "pushed_at": "2026-12-20T10:15:52Z",
+    "stars": 35422
   },
   "google-gemini/gemini-cli": {
     "archived": false,
     "full_name": "google-gemini/gemini-cli",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T01:09:12Z",
-    "stars": 110078
+    "pushed_at": "2026-12-20T01:11:18Z",
+    "stars": 110126
   },
   "google/adk-python": {
     "archived": false,
     "full_name": "google/adk-python",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-19T01:37:59Z",
-    "stars": 22722
+    "stars": 22743
   },
   "grafana/mcp-grafana": {
     "archived": false,
     "full_name": "grafana/mcp-grafana",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-18T17:17:45Z",
-    "stars": 3800
+    "stars": 3802
   },
   "huggingface/smolagents": {
     "archived": false,
     "full_name": "huggingface/smolagents",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T08:05:21Z",
-    "stars": 30897
+    "pushed_at": "2026-12-20T07:40:37Z",
+    "stars": 30906
   },
   "janhq/jan": {
     "archived": false,
     "full_name": "janhq/jan",
     "license": null,
     "pushed_at": "2026-11-23T07:01:13Z",
-    "stars": 46746
+    "stars": 46764
   },
   "langchain-ai/langgraph": {
     "archived": false,
     "full_name": "langchain-ai/langgraph",
     "license": "MIT",
-    "pushed_at": "2026-12-18T21:23:23Z",
-    "stars": 46505
+    "pushed_at": "2026-12-20T00:27:00Z",
+    "stars": 46542
   },
   "langfuse/langfuse": {
     "archived": false,
     "full_name": "langfuse/langfuse",
     "license": null,
-    "pushed_at": "2026-12-19T09:43:06Z",
-    "stars": 38817
+    "pushed_at": "2026-12-20T06:50:56Z",
+    "stars": 38847
   },
   "letta-ai/letta": {
     "archived": false,
     "full_name": "letta-ai/letta",
     "license": "Apache-2.0",
     "pushed_at": "2026-10-18T22:28:04Z",
-    "stars": 25771
+    "stars": 25779
   },
   "makenotion/notion-mcp-server": {
     "archived": false,
@@ -332,78 +332,78 @@
     "archived": false,
     "full_name": "mastra-ai/mastra",
     "license": null,
-    "pushed_at": "2026-12-19T11:53:17Z",
-    "stars": 30285
+    "pushed_at": "2026-12-20T12:00:49Z",
+    "stars": 30299
   },
   "mem0ai/mem0": {
     "archived": false,
     "full_name": "mem0ai/mem0",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-16T11:30:24Z",
-    "stars": 70711
+    "stars": 70743
   },
   "microsoft/autogen": {
     "archived": true,
     "full_name": "microsoft/autogen",
     "license": "CC-BY-4.0",
     "pushed_at": "2026-11-12T10:19:36Z",
-    "stars": 62006
+    "stars": 62008
   },
   "microsoft/mcp": {
     "archived": false,
     "full_name": "microsoft/mcp",
     "license": "MIT",
     "pushed_at": "2026-12-19T06:18:46Z",
-    "stars": 3945
+    "stars": 3948
   },
   "microsoft/playwright-mcp": {
     "archived": false,
     "full_name": "microsoft/playwright-mcp",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-17T23:28:40Z",
-    "stars": 41227
+    "stars": 41255
   },
   "ml-explore/mlx-lm": {
     "archived": false,
     "full_name": "ml-explore/mlx-lm",
     "license": "MIT",
     "pushed_at": "2026-12-17T04:38:29Z",
-    "stars": 8016
+    "stars": 8025
   },
   "modelcontextprotocol/inspector": {
     "archived": false,
     "full_name": "modelcontextprotocol/inspector",
     "license": null,
-    "pushed_at": "2026-12-18T07:43:19Z",
-    "stars": 11523
+    "pushed_at": "2026-12-20T08:46:44Z",
+    "stars": 11525
   },
   "modelcontextprotocol/python-sdk": {
     "archived": false,
     "full_name": "modelcontextprotocol/python-sdk",
     "license": "MIT",
-    "pushed_at": "2026-12-18T23:33:21Z",
-    "stars": 25200
+    "pushed_at": "2026-12-20T07:56:45Z",
+    "stars": 25204
   },
   "modelcontextprotocol/registry": {
     "archived": false,
     "full_name": "modelcontextprotocol/registry",
     "license": null,
-    "pushed_at": "2026-12-19T09:32:47Z",
-    "stars": 7584
+    "pushed_at": "2026-12-19T18:17:09Z",
+    "stars": 7585
   },
   "modelcontextprotocol/servers": {
     "archived": false,
     "full_name": "modelcontextprotocol/servers",
     "license": null,
-    "pushed_at": "2026-12-18T07:16:32Z",
-    "stars": 93009
+    "pushed_at": "2026-12-20T07:23:40Z",
+    "stars": 93022
   },
   "modelcontextprotocol/typescript-sdk": {
     "archived": false,
     "full_name": "modelcontextprotocol/typescript-sdk",
     "license": null,
-    "pushed_at": "2026-12-19T02:11:32Z",
-    "stars": 13944
+    "pushed_at": "2026-12-20T02:50:10Z",
+    "stars": 13951
   },
   "mongodb-js/mongodb-mcp-server": {
     "archived": false,
@@ -416,168 +416,168 @@
     "archived": false,
     "full_name": "mudler/LocalAI",
     "license": "MIT",
-    "pushed_at": "2026-12-19T03:21:41Z",
-    "stars": 50966
+    "pushed_at": "2026-12-20T10:43:13Z",
+    "stars": 50986
   },
   "ollama/ollama": {
     "archived": false,
     "full_name": "ollama/ollama",
     "license": "MIT",
-    "pushed_at": "2026-12-19T08:04:34Z",
-    "stars": 190696
+    "pushed_at": "2026-12-19T20:14:55Z",
+    "stars": 190814
   },
   "onlook-dev/onlook": {
     "archived": false,
     "full_name": "onlook-dev/onlook",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T01:23:30Z",
-    "stars": 28390
+    "pushed_at": "2026-12-19T18:40:56Z",
+    "stars": 28399
   },
   "open-webui/open-webui": {
     "archived": false,
     "full_name": "open-webui/open-webui",
     "license": null,
-    "pushed_at": "2026-12-19T11:41:07Z",
-    "stars": 161480
+    "pushed_at": "2026-12-19T12:00:52Z",
+    "stars": 161564
   },
   "openai/codex": {
     "archived": false,
     "full_name": "openai/codex",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T06:57:10Z",
-    "stars": 139137
+    "pushed_at": "2026-12-20T09:48:20Z",
+    "stars": 139275
   },
   "openai/openai-agents-python": {
     "archived": false,
     "full_name": "openai/openai-agents-python",
     "license": "MIT",
-    "pushed_at": "2026-12-19T04:02:11Z",
-    "stars": 31371
+    "pushed_at": "2026-12-20T11:55:11Z",
+    "stars": 31399
   },
   "oraios/serena": {
     "archived": false,
     "full_name": "oraios/serena",
     "license": null,
     "pushed_at": "2026-12-14T21:40:42Z",
-    "stars": 32366
+    "stars": 32393
   },
   "promptfoo/promptfoo": {
     "archived": false,
     "full_name": "promptfoo/promptfoo",
     "license": "MIT",
-    "pushed_at": "2026-12-19T09:39:54Z",
-    "stars": 28618
+    "pushed_at": "2026-12-20T07:44:54Z",
+    "stars": 28650
   },
   "punkpeye/awesome-mcp-servers": {
     "archived": false,
     "full_name": "punkpeye/awesome-mcp-servers",
     "license": "MIT",
     "pushed_at": "2026-12-16T21:59:06Z",
-    "stars": 99366
+    "stars": 99390
   },
   "pydantic/pydantic-ai": {
     "archived": false,
     "full_name": "pydantic/pydantic-ai",
     "license": "MIT",
-    "pushed_at": "2026-12-19T11:53:13Z",
-    "stars": 21792
+    "pushed_at": "2026-12-20T11:41:19Z",
+    "stars": 21812
   },
   "run-llama/llama_index": {
     "archived": false,
     "full_name": "run-llama/llama_index",
     "license": "MIT",
     "pushed_at": "2026-12-17T19:18:34Z",
-    "stars": 53300
+    "stars": 53308
   },
   "sgl-project/sglang": {
     "archived": false,
     "full_name": "sgl-project/sglang",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T11:48:43Z",
-    "stars": 40012
+    "pushed_at": "2026-12-20T11:57:57Z",
+    "stars": 40038
   },
   "stackblitz-labs/bolt.diy": {
     "archived": false,
     "full_name": "stackblitz-labs/bolt.diy",
     "license": "MIT",
     "pushed_at": "2026-12-04T22:45:46Z",
-    "stars": 20220
+    "stars": 20223
   },
   "stanfordnlp/dspy": {
     "archived": false,
     "full_name": "stanfordnlp/dspy",
     "license": "MIT",
-    "pushed_at": "2026-12-18T22:27:21Z",
-    "stars": 39583
+    "pushed_at": "2026-12-19T14:13:02Z",
+    "stars": 39589
   },
   "stripe/ai": {
     "archived": false,
     "full_name": "stripe/ai",
     "license": "MIT",
     "pushed_at": "2026-12-19T00:27:03Z",
-    "stars": 2144
+    "stars": 2147
   },
   "supabase/mcp": {
     "archived": false,
     "full_name": "supabase/mcp",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-18T20:34:14Z",
-    "stars": 3063
+    "stars": 3065
   },
   "unclecode/crawl4ai": {
     "archived": false,
     "full_name": "unclecode/crawl4ai",
     "license": "Apache-2.0",
     "pushed_at": "2026-12-18T15:13:49Z",
-    "stars": 89174
+    "stars": 89212
   },
   "upstash/context7": {
     "archived": false,
     "full_name": "upstash/context7",
     "license": "MIT",
     "pushed_at": "2026-12-18T21:17:19Z",
-    "stars": 66661
+    "stars": 66717
   },
   "vercel/ai": {
     "archived": false,
     "full_name": "vercel/ai",
     "license": null,
     "pushed_at": "2026-12-18T23:12:12Z",
-    "stars": 28643
+    "stars": 28657
   },
   "vllm-project/vllm": {
     "archived": false,
     "full_name": "vllm-project/vllm",
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-19T11:43:11Z",
-    "stars": 99132
+    "pushed_at": "2026-12-20T11:00:00Z",
+    "stars": 99182
   },
   "warpdotdev/warp": {
     "archived": false,
     "full_name": "warpdotdev/warp",
     "license": "AGPL-3.0",
-    "pushed_at": "2026-12-19T06:06:31Z",
-    "stars": 66360
+    "pushed_at": "2026-12-19T20:25:21Z",
+    "stars": 66369
   },
   "wonderwhy-er/DesktopCommanderMCP": {
     "archived": false,
     "full_name": "wonderwhy-er/DesktopCommanderMCP",
     "license": "MIT",
-    "pushed_at": "2026-12-18T23:28:59Z",
-    "stars": 10652
+    "pushed_at": "2026-12-20T00:15:25Z",
+    "stars": 10663
   },
   "yetone/magpie": {
     "archived": false,
     "full_name": "yetone/magpie",
     "license": "MIT",
-    "pushed_at": "2026-12-19T10:26:37Z",
-    "stars": 50368
+    "pushed_at": "2026-12-20T12:04:33Z",
+    "stars": 50621
   },
   "zed-industries/zed": {
     "archived": false,
     "full_name": "zed-industries/zed",
     "license": null,
-    "pushed_at": "2026-12-19T09:23:00Z",
-    "stars": 97223
+    "pushed_at": "2026-12-20T09:15:36Z",
+    "stars": 97285
   }
 }
