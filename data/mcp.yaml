@@ -92,12 +92,6 @@ groups:
         hosted: true
         description: Hosted MCP server for live crypto news ranked by market impact, with search and a daily digest.
         added: 2026-12-24
-
-
-
-
-
-
   - title: Reference and tooling
     tools:
       - name: Reference servers
