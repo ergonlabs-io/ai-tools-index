@@ -30,6 +30,12 @@ groups:
         url: https://usemagpie.ai
         repo: yetone/magpie
         description: Local gateway that lets Claude Code, Codex and other agents use any model, from the menu bar.
+      - name: Kunavo
+        dex: 108
+        url: https://kunavo.com
+        hosted: true
+        description: Paid OpenAI-compatible gateway with prepaid billing and per-key usage reporting.
+        added: 2026-12-05
   - title: Observability
     tools:
       - name: Langfuse
