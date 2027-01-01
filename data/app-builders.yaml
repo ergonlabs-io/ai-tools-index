@@ -71,3 +71,9 @@ groups:
         url: https://www.onlook.com/
         repo: onlook-dev/onlook
         description: Visual editor for React apps that writes design changes back to the code.
+      - name: Orkas
+        dex: 108
+        url: https://orkas.ai/use/build-apps/?source=gh_aitoolsindx
+        repo: Orkas-AI/Orkas
+        description: Builds web apps in an open-source desktop workspace with coordinated coding agents.
+        added: 2026-12-02
