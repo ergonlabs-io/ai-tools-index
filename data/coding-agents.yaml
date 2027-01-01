@@ -64,6 +64,12 @@ groups:
         url: https://www.warp.dev
         repo: warpdotdev/warp
         description: Terminal-based development environment with built-in coding agents.
+      - name: Bebok
+        dex: 108
+        url: https://github.com/henrykbrzoska/bebok
+        repo: henrykbrzoska/bebok
+        description: Local-first desktop coding agent with a Rust engine, any LLM provider, MCP and sub-agents.
+        added: 2026-12-04
   - title: Editor agents
     tools:
       - name: Cursor
