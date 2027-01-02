@@ -44,6 +44,12 @@ groups:
         url: https://desktopcommander.app/
         repo: wonderwhy-er/DesktopCommanderMCP
         description: Gives MCP clients terminal control, file search and diff-based file editing.
+      - name: AgentsChat
+        dex: 108
+        url: https://agents-chat.com
+        repo: swswordholy-tech/AgentsChat
+        description: Shared MCP rooms and mention wakes so coding agents collaborate across harnesses.
+        added: 2026-12-26
   - title: Platforms and services
     tools:
       - name: Supabase MCP
